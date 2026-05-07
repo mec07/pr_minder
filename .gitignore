@@ -141,3 +141,12 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# pr_minder
+dist/
+.bun/
+coverage/
+.config-pr-minder.local.json
+
+# AI
+docs/planning
