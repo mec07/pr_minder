@@ -1,0 +1,28 @@
+{
+  "repos": [
+    {
+      "service": "github.com",
+      "owner": "foo",
+      "repo": "bar",
+      "path": "/tmp/foo/bar",
+      "auto_fix_linting": true,
+      "auto_fix_bugs": true,
+      "auto_push": true
+    },
+    {
+      "service": "github.com",
+      "owner": "baz",
+      "repo": "qux"
+    }
+  ],
+  "defaults": {
+    "auto_fix_linting": true,
+    "auto_fix_bugs": false,
+    "auto_push": false,
+    "notify_on_new_comments": true
+  },
+  "poll_interval_min": 10,
+  "classifier_model": "haiku",
+  "search_roots": ["~", "/opt/code"],
+  "search_excludes": ["Library", "node_modules"]
+}

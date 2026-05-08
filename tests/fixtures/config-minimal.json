@@ -1,0 +1,8 @@
+{
+  "repos": [],
+  "defaults": {},
+  "poll_interval_min": 10,
+  "classifier_model": "haiku",
+  "search_roots": ["~"],
+  "search_excludes": []
+}

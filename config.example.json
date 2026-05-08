@@ -1,0 +1,23 @@
+{
+  "repos": [
+    {
+      "service": "github.com",
+      "owner": "your-org",
+      "repo": "your-repo",
+      "path": "/Users/you/src/github.com/your-org/your-repo",
+      "auto_fix_linting": true,
+      "auto_fix_bugs": false,
+      "auto_push": false
+    }
+  ],
+  "defaults": {
+    "auto_fix_linting": true,
+    "auto_fix_bugs": false,
+    "auto_push": false,
+    "notify_on_new_comments": true
+  },
+  "poll_interval_min": 10,
+  "classifier_model": "haiku",
+  "search_roots": ["~"],
+  "search_excludes": ["Library", "node_modules", ".cache", ".bun", ".cargo", ".npm", "Applications"]
+}
